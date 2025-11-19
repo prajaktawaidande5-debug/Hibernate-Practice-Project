@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="com.Entity.Employee" table="emp">
+
+        <id name="eid" type="int" column="eid">
+            <generator class="increment"/>
+        </id>
+
+        <property name="ename" type="string" column="ename"/>
+        <property name="eaddress" type="string" column="eaddress"/>
+
+    </class>
+</hibernate-mapping>
